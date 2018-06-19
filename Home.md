@@ -34,7 +34,7 @@ Stats:
 * [Astra] determines spell damage, chance, and accuracy, as well as general spell resistance. [Astra] is the representation of a character's arcane affinity and ability to control and resist it.
 * [Agility] determines dodge chance and initiative, as well as the ability to personally avoid traps and environmental dangers in the world. [Agility] is the representation of a character's speed and nimbleness.
 * [Toughness] determines damage mitigation, both in combat and the world. [Toughness] is the representation of a character's physical endurance.
-* [Acuity] determines debuff resistance, including damage over time attacks, as well as mitigating some environmental effects in the world, as well as ability to resist the effects of panic. [Acuity] is the representation of a character's ability to remain composed during stressful situations.
+* [Acuity] determines debuff resistance, including damage over time attacks, as well as mitigating some environmental effects in the world, and the ability to resist the effects of panic. [Acuity] is the representation of a character's ability to remain composed during stressful situations.
 * [Empathy] determines heal strength and buff duration, as well as ability to resist the effects of panic. [Empathy] is the representation of a character's selflessness and serenity.
 * [Contempt] determines debuff duration and strength, including damage over times abilities, as well as ability to resist exhaustion. [Contempt] is the representation of a character's ability to weaken others, and also their inner drive to beat the odds.
 * [Health] determines hit points, and [Energy] determines resource values. [Health] is consumed by taking damage, and [Energy] is consumed by using abilities.
