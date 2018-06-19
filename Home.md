@@ -4,19 +4,27 @@ Below is a description of the intended design for the game. Mostly just notes at
 
 ***
 
-Description: Ollara is a text-based rogue-lite dungeon-crawler RPG with procedurally generated rooms.
+Description:
+
+Ollara is a text-based rogue-lite dungeon-crawler RPG with procedurally generated rooms.
 
 ***
 
-Characters: Players will generate several (4-5) characters at game start to make up their party, whose stats, abilities, and starting equipment can be taken from a randomly generated pool. Characters have multiple stats that determine their own and the party's performance in exploring and combat.
+Characters:
+
+Players will generate several (4-5) characters at game start to make up their party, whose stats, abilities, and starting equipment can be taken from a randomly generated pool. Characters have multiple stats that determine their own and the party's performance in exploring and combat.
 
 ***
 
-Rooms: Each dungeon room will be a square room with each side of the room: the side you start on, the left side, the right side, and the far side, with randomly generated features, including environmental dangers, traps, loot, and monsters. Each room will have at least one exit. Previous rooms can not be revisited, and rooms do not exist within a logical space, meaning that taking four lefts will not bring you back to the start.
+Rooms:
+
+Each dungeon room will be a square room with each side of the room: the side you start on, the left side, the right side, and the far side, with randomly generated features, including environmental dangers, traps, loot, and monsters. Each room will have at least one exit. Previous rooms can not be revisited, and rooms do not exist within a logical space, meaning that taking four lefts will not bring you back to the start.
 
 ***
 
-Combat: Combat is turn-based, following an initiative system. There is no battlefield: allies and enemies simply target each other and use abilities.
+Combat:
+
+Combat is turn-based, following an initiative system. There is no battlefield: allies and enemies simply target each other and use abilities.
 
 ***
 
