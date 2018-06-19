@@ -20,7 +20,7 @@
 
 ***
 
-Combat Stats:
+### Combat Stats:
 * Melee Damage [Might]: Extra damage inflicted by melee weapons.
 * Melee Accuracy [Might]: Chance to hit with melee weapons.
 * Crit Chance [Finesse, Luck]: Chance to deal additional damage with attacks.
@@ -41,7 +41,10 @@ Combat Stats:
 
 ***
 
-Attribute Interference:
+### Attribute Interference:
+
+Increasing some attributes will reduce the ceiling that other attributes can be increased to.
+
 * Might and Finesse are at odds with each other. A character cannot be both powerful and precise.
 * Astra and Acuity are at odds with each other. A character cannot be both mentally vulnerable and mentally strong.
 * Agility and Toughness are at odds with each other. A character cannot be both lithe and physically built.
