@@ -1,9 +1,3 @@
-# Header 1
-
-## Header 2
-
-### Header 3
-
 [Might] determines melee damage and accuracy, as well as using strength to interact with items in the world. [Might] is the representation of a character's physical strength and ability to use heavy weapons and objects.
 
 [Finesse] determines crit chance and ranged accuracy, as well as the ability to spot treasure and ambushes in the world. [Finesse] is the representation of a character's perception and focus, both physically and mentally.
