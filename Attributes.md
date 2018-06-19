@@ -43,6 +43,6 @@ Combat Stats:
 
 Attribute Interference:
 * Might and Finesse are at odds with each other. A character cannot be both powerful and precise.
-* Astra and Acuity are at odds with each other. A character cannot be both mentally open and mentally strong.
-* Agility and Toughness are at odds with each other. A character cannot be both physically built and lithe.
+* Astra and Acuity are at odds with each other. A character cannot be both mentally vulnerable and mentally strong.
+* Agility and Toughness are at odds with each other. A character cannot be both lithe and physically built.
 * Empathy and Contempt are at odds with each other. A character cannot be both caring and uncaring.
