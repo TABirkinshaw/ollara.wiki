@@ -1,0 +1,1 @@
+Combat is turn-based, following an initiative system. There is no battlefield: allies and enemies simply target each other and use abilities.
