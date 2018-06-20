@@ -1,4 +1,4 @@
-`class character`
+`class Character`
 
 Member variables:
 
