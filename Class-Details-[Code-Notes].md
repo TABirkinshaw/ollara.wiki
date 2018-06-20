@@ -14,37 +14,37 @@ Member Variables:
 
 * `panic : float`
 
-* `meleeDmg : float`
+* `meleeDmg : float` - calculated with weapon damage and Might
 
-* `meleeAcc : float`
+* `meleeAcc : float` - calculated with weapon accuracy and Might
 
-* `crit : float`
+* `crit : float` - calculated with weapon crit, and Finesse, and Luck
 
-* `rangeAcc : float`
+* `rangeAcc : float` - calculated with weapon accuracy and Finesse
 
-* `spellDmg : float`
+* `spellDmg : float` - calculated with spell damage and Astra
 
-* `spellAcc : float`
+* `spellAcc : float` - calculated with spell accuracy and Astra
 
-* `sMitigation : float`
+* `sMitigation : float` - calculated with armour resistance stat and Astra
 
-* `dodge : float`
+* `dodge : float` - calculated with armour dodge stat, Agility, and Luck
 
-* `inititative : float`
+* `inititative : float` - calculated with Agility
 
-* `pMitigation : float`
+* `pMitigation : float` - calculated with armour defence stat and Toughness
 
-* `debuffRes : float`
+* `debuffRes : float` - calculated with Acuity
 
-* `panicRes : float`
+* `panicRes : float` - calculated with Acuity
 
-* `healStr : float`
+* `healStr : float` - calculated with heal strength and Empathy
 
-* `buffSt : float`
+* `buffSt : float` - calculated with buff strength and Empathy
 
-* `debuffStr : float`
+* `debuffStr : float` - calculated with debuff strength and Contempt
 
-* `panicSpreadMit : float`
+* `panicSpreadMit : float` - calculated with panic spread resistance, Acuity, Empathy, and Contempt
 
 ***
 
@@ -52,7 +52,7 @@ Member Variables:
 
 Member Variables:
 
-* `background : Background`
+* `background : Background` - background for the character
 
 * `might : float`
 
