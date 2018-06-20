@@ -5,3 +5,5 @@ All characters can become panicked from negatives things occurring. Characters a
 * Acuity can help a character to resist incoming panic from external sources.
 * Empathy lowers the panic spread amount for the whole party. Each character's Empathy stat adds together to calculate the whole party's panic spread resistance.
 * Contempt helps a character resist radiant panic.
+
+***
