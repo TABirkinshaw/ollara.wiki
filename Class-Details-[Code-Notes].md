@@ -52,7 +52,7 @@ Member Variables:
 
 Member Variables:
 
-* `background : Background` - background for the character
+* `background : Background` - background for the character that helps decide base stats
 
 * `might : float`
 
