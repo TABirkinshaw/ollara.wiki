@@ -1,10 +1,58 @@
-`class Character`
+`class BaseUnit`
 
-Member variables:
+Member Variables:
 
 * `name : String`
 
 * `race : Race`
+
+* `health : float`
+
+* `energy : float`
+
+* `luck : float`
+
+* `panic : float`
+
+* `meleeDmg : float`
+
+* `meleeAcc : float`
+
+* `crit : float`
+
+* `rangeAcc : float`
+
+* `spellDmg : float`
+
+* `spellAcc : float`
+
+* `sMitigation : float`
+
+* `dodge : float`
+
+* `inititative : float`
+
+* `pMitigation : float`
+
+* `debuffRes : float`
+
+* `panicRes : float`
+
+* `healStr : float`
+
+* `buffSt : float`
+
+* `debuffStr : float`
+
+* `panicSpreadMit : float`
+
+***
+
+`class Character`
+
+Member Variables:
+
+* `background : Background`
 
 * `might : float`
 
@@ -22,8 +70,11 @@ Member variables:
 
 * `contempt : float`
 
-* `health : float`
+***
 
-* `energy : float`
+`class Enemy`
 
-* `luck : float`
+Member Variables:
+
+
+***
