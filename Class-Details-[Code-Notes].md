@@ -1,4 +1,4 @@
-### Characters:
+`class character`
 
 Member variables:
 
