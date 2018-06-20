@@ -48,7 +48,7 @@ Member Variables:
 
 ***
 
-`class Character`
+`class Character : BaseUnit`
 
 Member Variables:
 
@@ -72,7 +72,7 @@ Member Variables:
 
 ***
 
-`class Enemy`
+`class Enemy : BaseUnit`
 
 Member Variables:
 
