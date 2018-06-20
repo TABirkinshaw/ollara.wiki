@@ -2,28 +2,28 @@
 
 Member variables:
 
-`name : String`
+* `name : String`
 
-`race : Race`
+* `race : Race`
 
-`might : float`
+* `might : float`
 
-`finesse : float`
+* `finesse : float`
 
-`astra : float`
+* `astra : float`
 
-`agility : float`
+* `agility : float`
 
-`toughness : float`
+* `toughness : float`
 
-`acuity : float`
+* `acuity : float`
 
-`empathy : float`
+* `empathy : float`
 
-`contempt : float`
+* `contempt : float`
 
-`health : float`
+* `health : float`
 
-`energy : float`
+* `energy : float`
 
-`luck : float`
+* `luck : float`
