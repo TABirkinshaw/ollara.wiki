@@ -14,37 +14,37 @@ Member Variables:
 
 * `panic : float`
 
-* `meleeDmg : float` - calculated with weapon damage and Might
+* `meleeDamage : float` - calculated with weapon damage and Might
 
-* `meleeAcc : float` - calculated with weapon accuracy and Might
+* `meleeAccuracy : float` - calculated with weapon accuracy and Might
 
-* `crit : float` - calculated with weapon crit, and Finesse, and Luck
+* `criticalChance : float` - calculated with weapon crit, and Finesse, and Luck
 
-* `rangeAcc : float` - calculated with weapon accuracy and Finesse
+* `rangedAccuracy : float` - calculated with weapon accuracy and Finesse
 
-* `spellDmg : float` - calculated with spell damage and Astra
+* `spellDamage : float` - calculated with spell damage and Astra
 
-* `spellAcc : float` - calculated with spell accuracy and Astra
+* `spellAccuracy : float` - calculated with spell accuracy and Astra
 
-* `sMitigation : float` - calculated with armour resistance stat and Astra
+* `spellMitigation : float` - calculated with armour resistance stat and Astra
 
-* `dodge : float` - calculated with armour dodge stat, Agility, and Luck
+* `dodgeChance : float` - calculated with armour dodge stat, Agility, and Luck
 
 * `inititative : float` - calculated with Agility
 
-* `pMitigation : float` - calculated with armour defence stat and Toughness
+* `physicalMitigation : float` - calculated with armour defence stat and Toughness
 
-* `debuffRes : float` - calculated with Acuity
+* `debuffResistance : float` - calculated with Acuity
 
-* `panicRes : float` - calculated with Acuity
+* `panicResistance : float` - calculated with Acuity
 
-* `healStr : float` - calculated with heal strength and Empathy
+* `healStrength : float` - calculated with heal strength and Empathy
 
-* `buffSt : float` - calculated with buff strength and Empathy
+* `buffStrength : float` - calculated with buff strength and Empathy
 
-* `debuffStr : float` - calculated with debuff strength and Contempt
+* `debuffStrength : float` - calculated with debuff strength and Contempt
 
-* `panicSpreadMit : float` - calculated with panic spread resistance, Acuity, Empathy, and Contempt
+* `panicSpreadMitigation : float` - calculated with panic spread resistance, Acuity, Empathy, and Contempt
 
 ***
 
