@@ -14,37 +14,37 @@ Member Variables:
 
 * `panic : float`
 
-* `meleeDamage : float` - calculated with weapon damage and Might
+* `MeleeDamage : float` - calculated with weapon damage and Might
 
-* `meleeAccuracy : float` - calculated with weapon accuracy and Might
+* `MeleeAccuracy : float` - calculated with weapon accuracy and Might
 
-* `criticalChance : float` - calculated with weapon crit, and Finesse, and Luck
+* `CriticalChance : float` - calculated with weapon crit, and Finesse, and Luck
 
-* `rangedAccuracy : float` - calculated with weapon accuracy and Finesse
+* `RangedAccuracy : float` - calculated with weapon accuracy and Finesse
 
-* `spellDamage : float` - calculated with spell damage and Astra
+* `SpellDamage : float` - calculated with spell damage and Astra
 
-* `spellAccuracy : float` - calculated with spell accuracy and Astra
+* `SpellAccuracy : float` - calculated with spell accuracy and Astra
 
-* `spellMitigation : float` - calculated with armour resistance stat and Astra
+* `SpellMitigation : float` - calculated with armour resistance stat and Astra
 
-* `dodgeChance : float` - calculated with armour dodge stat, Agility, and Luck
+* `DodgeChance : float` - calculated with armour dodge stat, Agility, and Luck
 
-* `inititative : float` - calculated with Agility
+* `Inititative : float` - calculated with Agility
 
-* `physicalMitigation : float` - calculated with armour defence stat and Toughness
+* `PhysicalMitigation : float` - calculated with armour defence stat and Toughness
 
-* `debuffResistance : float` - calculated with Acuity
+* `DebuffResistance : float` - calculated with Acuity
 
-* `panicResistance : float` - calculated with Acuity
+* `PanicResistance : float` - calculated with Acuity
 
-* `healStrength : float` - calculated with heal strength and Empathy
+* `HealStrength : float` - calculated with heal strength and Empathy
 
-* `buffStrength : float` - calculated with buff strength and Empathy
+* `BuffStrength : float` - calculated with buff strength and Empathy
 
-* `debuffStrength : float` - calculated with debuff strength and Contempt
+* `DebuffStrength : float` - calculated with debuff strength and Contempt
 
-* `panicSpreadMitigation : float` - calculated with panic spread resistance, Acuity, Empathy, and Contempt
+* `PanicSpreadMitigation : float` - calculated with panic spread resistance, Acuity, and Contempt
 
 ***
 
